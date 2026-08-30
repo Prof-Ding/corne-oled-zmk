@@ -104,7 +104,7 @@
             // |    | ESC  | HOME |  UP  |  END  | PGUP |   | F7  | F8  | F9  | F10 | BKSP |    |
             // |    | TAB  | LEFT | DOWN |  RGHT | PGDN |   | F4  | F5  | F6  | M1  | DEL  |    |
             // |    | CTRL | WIN  | ALT  |  F11  | F12  |   | F1  | F2  | F3  | M2  | ENT  |    |
-            //                    | SHFT |  CTRL | PRNT |   |     | MED | SPC |
+            //                    | SHFT |  DESK | PRNT |   |     | MED | SPC |
 
             bindings = <
 &trans  &kp ESC    &kp HOME      &kp UP      &kp END    &kp PG_UP      &kp F7  &kp F8  &kp F9     &kp F10   &kp BACKSPACE  &trans
