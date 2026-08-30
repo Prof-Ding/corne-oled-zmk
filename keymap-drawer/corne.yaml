@@ -50,9 +50,9 @@ layers:
   - '#'
   - $
   - '%'
-  - KP 7
-  - KP 8
-  - KP 9
+  - '7'
+  - '8'
+  - '9'
   - \
   - BACKSPACE
   - {t: ▽, type: trans}
@@ -62,9 +62,9 @@ layers:
   - '*'
   - (
   - )
-  - KP 4
-  - KP 5
-  - KP 6
+  - '4'
+  - '5'
+  - '6'
   - /
   - '='
   - {t: ▽, type: trans}
@@ -74,16 +74,16 @@ layers:
   - '}'
   - '['
   - ']'
-  - KP 1
-  - KP 2
-  - KP 3
+  - '1'
+  - '2'
+  - '3'
   - '-'
   - ENTER
   - {t: ▽, type: trans}
   - LSHIFT
   - LCTRL
   - '&degree'
-  - KP DOT
+  - .
   - {type: held}
   - KP 0
   NAV:
@@ -124,7 +124,7 @@ layers:
   - ENTER
   - {t: ▽, type: trans}
   - LSHIFT
-  - LCTRL
+  - '&desktop'
   - '&screenshot'
   - {type: held}
   - MED
