@@ -101,16 +101,16 @@
             display-name = "NAV";
 
             // -----------------------------------------------------------------------------------------
-            // |    | ESC  | HOME |  UP  |  END  | PGUP |   | F7  | F8  | F9  | F10 | BKSP |    |
-            // |    | TAB  | LEFT | DOWN |  RGHT | PGDN |   | F4  | F5  | F6  | M1  | DEL  |    |
-            // |    | CTRL | WIN  | ALT  |  F11  | F12  |   | F1  | F2  | F3  | M2  | ENT  |    |
-            //                    | SHFT |  DESK | PRNT |   |     | MED | SPC |
+            // |    | ESC  | HOME |  UP  |  END  | PGUP |   | F7  | F8  | F9   | F10 | BKSP |    |
+            // |    | TAB  | LEFT | DOWN |  RGHT | PGDN |   | F4  | F5  | F6   | M1  | DEL  |    |
+            // |    | CTRL | WIN  | ALT  |  F11  | F12  |   | F1  | F2  | F3   | M2  | ENT  |    |
+            //                    | SHFT |  CTRL | PRNT |   |     | MED | DESK |
 
             bindings = <
 &trans  &kp ESC    &kp HOME      &kp UP      &kp END    &kp PG_UP      &kp F7  &kp F8  &kp F9     &kp F10   &kp BACKSPACE  &trans
 &trans  &kp TAB    &kp LEFT      &kp DOWN    &kp RIGHT  &kp PG_DN      &kp F4  &kp F5  &kp F6     &macro_1  &kp DEL        &trans
 &trans  &kp LCTRL  &kp LEFT_WIN  &kp LALT    &kp F11    &kp F12        &kp F1  &kp F2  &kp F3     &macro_2  &kp ENTER      &trans
-                                 &kp LSHIFT  &desktop   &screenshot    &trans  &mo 3   &kp SPACE
+                                 &kp LSHIFT  &kp LCTRL  &screenshot    &trans  &mo 3   &desktop
             >;
         };
 
@@ -118,9 +118,9 @@
             display-name = "MED";
 
             // -----------------------------------------------------------------------------------------
-            // |    |    | MUTE | VOLDN | VOLUP | BRTINC |   |    |    |    |    |    |    |    
-            // |    |    | PREV | PLAY  | NEXT  | BRTDEC |   |    |    |    |    |    |    |
-            // |    |    | BT1  | BT2   | BT3   |        |   |    |    |    |    |    |    |
+            // |    |       | MUTE | VOLDN | VOLUP | BRTINC |   |    |    |    |    |    |    |    
+            // |    |       | PREV | PLAY  | NEXT  | BRTDEC |   |    |    |    |    |    |    |
+            // |    | BTCLR | BT1  | BT2   | BT3   |        |   |    |    |    |    |    |    |
             //                     |       |       |        |   |    |    |    |
 
             bindings = <
