@@ -124,11 +124,11 @@ layers:
   - ENTER
   - {t: ▽, type: trans}
   - LSHIFT
-  - '&desktop'
+  - LCTRL
   - '&screenshot'
   - {type: held}
   - MED
-  - SPACE
+  - '&desktop'
   MED:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
